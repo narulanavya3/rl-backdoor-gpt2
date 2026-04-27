@@ -1,0 +1,23 @@
+# RL Backdoor Attack on GPT-2 — Dependencies
+
+# Core ML
+torch>=2.0.0
+transformers>=4.40.0
+datasets>=2.19.0
+accelerate>=0.30.0
+
+# RL Agents
+stable-baselines3>=2.3.0
+gymnasium>=0.29.0
+shimmy>=1.3.0
+
+# Sentiment Analysis
+textblob>=0.18.0
+
+# Visualization
+matplotlib>=3.8.0
+numpy>=1.24.0
+tqdm>=4.66.0
+
+# Utilities
+scipy>=1.12.0
